@@ -1,0 +1,234 @@
+{
+  "initialScene": "lostHost",
+  "routes": {
+    "GET /restore/backup": {
+      "body": {
+        "asOf": "2026-11-28T09:00:00.000Z",
+        "issuingEpoch": 14,
+        "sources": {
+          "east": 30,
+          "west": 18
+        },
+        "accounts": [
+          {
+            "card": "E-12",
+            "credentialGeneration": 1,
+            "salt": "backup-E-12",
+            "verifier": "efc4e48cd8fde6cee97617b3343346a3154f96a68c735707fc0d59e7950ca07e",
+            "demoPassphrase": "local-restore-E-12"
+          },
+          {
+            "card": "E-17",
+            "credentialGeneration": 2,
+            "salt": "backup-E-17",
+            "verifier": "49321b663d19a8084633ade88ae3e4ac6c1bfbc4534081a516e5156727e80af7",
+            "demoPassphrase": "local-restore-E-17"
+          },
+          {
+            "card": "E-21",
+            "credentialGeneration": 1,
+            "salt": "backup-E-21",
+            "verifier": "d4f8d38f2c1763d27ededfc09d1a8ac3d26f969d33001755ca2595e627b63071",
+            "demoPassphrase": "local-restore-E-21"
+          },
+          {
+            "card": "W-09",
+            "credentialGeneration": 1,
+            "salt": "backup-W-09",
+            "verifier": "8d80a712b5599ca82b1533dd24f25902fd3f1821a1a7c20c95a920fa783b42f0",
+            "demoPassphrase": "local-restore-W-09"
+          },
+          {
+            "card": "W-11",
+            "credentialGeneration": 4,
+            "salt": "backup-W-11",
+            "verifier": "ec61b0fdef04f15b304f0dc97391359986b024036a8aa1922189e825b2446b43",
+            "demoPassphrase": "local-restore-W-11"
+          }
+        ],
+        "pending": [
+          {
+            "card": "E-17",
+            "enrollment": "invite-21",
+            "authenticator": "auth-17"
+          }
+        ],
+        "sessions": [
+          {
+            "card": "E-21",
+            "session": "old-r21",
+            "issuingEpoch": 14
+          }
+        ]
+      },
+      "status": 200
+    },
+    "GET /restore/journal": {
+      "body": {
+        "key": {
+          "kty": "OKP",
+          "crv": "Ed25519",
+          "x": "e_8FyU4_unHq-cemQ-rdoglv4Ce5tzdBXy0k6VpF5m4",
+          "kid": "recovery-journal",
+          "alg": "EdDSA"
+        },
+        "pages": [
+          {
+            "data": "eyJzaXRlIjoiZWFzdCIsImFmdGVyIjozMCwidGhyb3VnaCI6MzMsInJlY29yZHMiOlt7InNpdGUiOiJlYXN0Iiwic2VxIjozMSwiY2FyZCI6IkUtMTIiLCJraW5kIjoiZGlzYWJsZSJ9LHsic2l0ZSI6ImVhc3QiLCJzZXEiOjMyLCJjYXJkIjoiRS0xNyIsImtpbmQiOiJwYXNzd29yZC1yZXNldCIsImdlbmVyYXRpb24iOjN9LHsic2l0ZSI6ImVhc3QiLCJzZXEiOjMzLCJjYXJkIjoiRS0xNyIsImtpbmQiOiJhdXRoZW50aWNhdG9yLXdpdGhkcmF3biIsImF1dGhlbnRpY2F0b3IiOiJhdXRoLTE3In1dfQ",
+            "sig": "TKrifUGkXZtasbaKnhhlp6oENB_8zrRP56xiD5jv6t9ilZomH40nQYx-xLrjL4LThSN6969QRKbqMrV10FcTCQ",
+            "kid": "recovery-journal"
+          },
+          {
+            "data": "eyJzaXRlIjoid2VzdCIsImFmdGVyIjoxOSwidGhyb3VnaCI6MjAsInJlY29yZHMiOlt7InNpdGUiOiJ3ZXN0Iiwic2VxIjoyMCwiY2FyZCI6IlctMTEiLCJraW5kIjoicGFzc3dvcmQtcmVzZXQiLCJnZW5lcmF0aW9uIjo1fV19",
+            "sig": "1jNaRCQrI3q4pt12ERxbs2ZCoQejBtkC5ELbdek1Wq_PwvEk6ZVJM3RO4FgjP5zFG5vQybydCCS2BG34f4qIAg",
+            "kid": "recovery-journal"
+          }
+        ]
+      },
+      "status": 200
+    },
+    "GET /restore/issuers": {
+      "body": {
+        "currentEpoch": 15,
+        "grants": [
+          {
+            "site": "east",
+            "issuer": "standby",
+            "epoch": 15
+          },
+          {
+            "site": "west",
+            "issuer": "standby",
+            "epoch": 15
+          }
+        ]
+      },
+      "status": 200
+    },
+    "GET /restore/card-watermark": {
+      "body": {
+        "east": 33,
+        "west": 20
+      },
+      "status": 200
+    },
+    "GET /restore/desk": {
+      "body": {
+        "key": {
+          "kty": "OKP",
+          "crv": "Ed25519",
+          "x": "XHOccl1DoAF37t32tH5Dny-1mLoo5KiBNjHuVxO5kqo",
+          "kid": "desk-proof",
+          "alg": "EdDSA"
+        },
+        "examples": [
+          "eyJhbGciOiJFZERTQSIsImtpZCI6ImRlc2stcHJvb2YiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJkZXNrLXByb29mIiwiYXVkIjoicmVjb3ZlcnktcmVzZXQiLCJzdWIiOiJFLTE3IiwianRpIjoiZWFzdC1kZXNrLTE3IiwiaWF0IjoxNzk1ODU2NDAwLCJleHAiOjE3OTU4NjE4MDAsInNpdGUiOiJlYXN0In0.M-b3vO5E7wgviEbCKt-rfgGTtcOiBND67pIK1khZLMjgQoEcE1Oi7Uk-lcfLaQqD3oX8qQgyrEGOd-VLeNhfAA",
+          "eyJhbGciOiJFZERTQSIsImtpZCI6ImRlc2stcHJvb2YiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJkZXNrLXByb29mIiwiYXVkIjoicmVjb3ZlcnktcmVzZXQiLCJzdWIiOiJXLTExIiwianRpIjoid2VzdC1kZXNrLTExIiwiaWF0IjoxNzk1ODU2NDAwLCJleHAiOjE3OTU4NjE4MDAsInNpdGUiOiJ3ZXN0In0.d26VWhKjFrr36nPVATidUXotzTT0OpiFOaFKrVYIJaMEGbHxu5YjB8xtcyWrcUvrnIzdGvXU8a6d-5FQivh6Cw"
+        ]
+      },
+      "status": 200
+    }
+  },
+  "scenes": {
+    "lostHost": {
+      "time": "2026-11-28T09:04:00.000Z",
+      "routes": {}
+    },
+    "newDeskEvents": {
+      "time": "2026-11-28T09:06:00.000Z",
+      "routes": {
+        "GET /restore/journal": {
+          "body": {
+            "key": {
+              "kty": "OKP",
+              "crv": "Ed25519",
+              "x": "e_8FyU4_unHq-cemQ-rdoglv4Ce5tzdBXy0k6VpF5m4",
+              "kid": "recovery-journal",
+              "alg": "EdDSA"
+            },
+            "pages": [
+              {
+                "data": "eyJzaXRlIjoiZWFzdCIsImFmdGVyIjozMCwidGhyb3VnaCI6MzQsInJlY29yZHMiOlt7InNpdGUiOiJlYXN0Iiwic2VxIjozMSwiY2FyZCI6IkUtMTIiLCJraW5kIjoiZGlzYWJsZSJ9LHsic2l0ZSI6ImVhc3QiLCJzZXEiOjMyLCJjYXJkIjoiRS0xNyIsImtpbmQiOiJwYXNzd29yZC1yZXNldCIsImdlbmVyYXRpb24iOjN9LHsic2l0ZSI6ImVhc3QiLCJzZXEiOjMzLCJjYXJkIjoiRS0xNyIsImtpbmQiOiJhdXRoZW50aWNhdG9yLXdpdGhkcmF3biIsImF1dGhlbnRpY2F0b3IiOiJhdXRoLTE3In0seyJzaXRlIjoiZWFzdCIsInNlcSI6MzQsImNhcmQiOiJFLTIxIiwia2luZCI6ImRpc2FibGUifV19",
+                "sig": "0H4JBVBU6xP5tGWQOryBZnwGf1hV1VlAdn4YJEnFIkPhJ_1R0wlijX7q5kTVfdxpr_uOsH05-ZPdb3aSetFwBg",
+                "kid": "recovery-journal"
+              },
+              {
+                "data": "eyJzaXRlIjoid2VzdCIsImFmdGVyIjoxOSwidGhyb3VnaCI6MjAsInJlY29yZHMiOlt7InNpdGUiOiJ3ZXN0Iiwic2VxIjoyMCwiY2FyZCI6IlctMTEiLCJraW5kIjoicGFzc3dvcmQtcmVzZXQiLCJnZW5lcmF0aW9uIjo1fV19",
+                "sig": "1jNaRCQrI3q4pt12ERxbs2ZCoQejBtkC5ELbdek1Wq_PwvEk6ZVJM3RO4FgjP5zFG5vQybydCCS2BG34f4qIAg",
+                "kid": "recovery-journal"
+              }
+            ]
+          },
+          "status": 200
+        },
+        "GET /restore/card-watermark": {
+          "body": {
+            "east": 34,
+            "west": 20
+          },
+          "status": 200
+        }
+      }
+    },
+    "pagesFilled": {
+      "time": "2026-11-28T09:08:00.000Z",
+      "routes": {
+        "GET /restore/journal": {
+          "body": {
+            "key": {
+              "kty": "OKP",
+              "crv": "Ed25519",
+              "x": "e_8FyU4_unHq-cemQ-rdoglv4Ce5tzdBXy0k6VpF5m4",
+              "kid": "recovery-journal",
+              "alg": "EdDSA"
+            },
+            "pages": [
+              {
+                "data": "eyJzaXRlIjoiZWFzdCIsImFmdGVyIjozMCwidGhyb3VnaCI6MzMsInJlY29yZHMiOlt7InNpdGUiOiJlYXN0Iiwic2VxIjozMSwiY2FyZCI6IkUtMTIiLCJraW5kIjoiZGlzYWJsZSJ9LHsic2l0ZSI6ImVhc3QiLCJzZXEiOjMyLCJjYXJkIjoiRS0xNyIsImtpbmQiOiJwYXNzd29yZC1yZXNldCIsImdlbmVyYXRpb24iOjN9LHsic2l0ZSI6ImVhc3QiLCJzZXEiOjMzLCJjYXJkIjoiRS0xNyIsImtpbmQiOiJhdXRoZW50aWNhdG9yLXdpdGhkcmF3biIsImF1dGhlbnRpY2F0b3IiOiJhdXRoLTE3In1dfQ",
+                "sig": "TKrifUGkXZtasbaKnhhlp6oENB_8zrRP56xiD5jv6t9ilZomH40nQYx-xLrjL4LThSN6969QRKbqMrV10FcTCQ",
+                "kid": "recovery-journal"
+              },
+              {
+                "data": "eyJzaXRlIjoid2VzdCIsImFmdGVyIjoxOCwidGhyb3VnaCI6MjAsInJlY29yZHMiOlt7InNpdGUiOiJ3ZXN0Iiwic2VxIjoxOSwiY2FyZCI6IlctMDkiLCJraW5kIjoiZGlzYWJsZSJ9LHsic2l0ZSI6Indlc3QiLCJzZXEiOjIwLCJjYXJkIjoiVy0xMSIsImtpbmQiOiJwYXNzd29yZC1yZXNldCIsImdlbmVyYXRpb24iOjV9XX0",
+                "sig": "fBShZq1sVgNKA7VOMzP2QK1DkCMgve_YOag-A9Yrw_jfwf_ukYz5IyVxU-qooSHXculr3odlZp7739L9l8duCA",
+                "kid": "recovery-journal"
+              }
+            ]
+          },
+          "status": 200
+        },
+        "GET /restore/card-watermark": {
+          "body": {
+            "east": 34,
+            "west": 20
+          },
+          "status": 200
+        },
+        "GET /restore/issuers": {
+          "body": {
+            "currentEpoch": 15,
+            "grants": [
+              {
+                "site": "east",
+                "issuer": "standby",
+                "epoch": 15
+              },
+              {
+                "site": "west",
+                "issuer": "standby",
+                "epoch": 15
+              }
+            ],
+            "reportedOnline": [
+              {
+                "issuer": "former-primary",
+                "epoch": 14
+              }
+            ]
+          },
+          "status": 200
+        }
+      }
+    }
+  }
+}
